@@ -1,0 +1,6 @@
+train: C:/Users/lavan/OneDrive/Desktop/sugarcane_yolo_project_v3/dataset/train/images 
+val: C:/Users/lavan/OneDrive/Desktop/sugarcane_yolo_project_v3/dataset/valid/images
+test: C:/Users/lavan/OneDrive/Desktop/sugarcane_yolo_project_v3/dataset/test/images
+
+nc: 2
+names: ['bud', 'node']
